@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Host-specific divergence in motility and sulfur metabolism across 2,000 Desulfovibrio genomes | DesulfoBase</title>
+<meta name="description" content="Manuscript in preparation. Jagadrupa Sahoo and colleagues compare predicted motility and sulfur metabolism in 2,023 representative genomes from 78 Desulfovibrio species.">
+<link rel="icon" href="./desulfobase.png">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#142e47;--muted:#455d71;--blue:#1259a0;--hair:#c8d5df;--teal:#056c68;}
+body{margin:0;color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:white}
+nav{background:#102e59;color:white}
+nav div,main{width:min(91%,944px);margin:auto}
+nav div,.brand,.tools,footer{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+nav div{min-height:64px;padding:12px 0}
+nav a{color:#e5f4ff;text-decoration:none;font-size:15px}
+.brand{font-size:22px;letter-spacing:-.6px;color:white;font-weight:650;gap:10px}
+.brand img{width:43px;height:38px;object-fit:contain}
+a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.tools{margin:36px 0 12px;font-size:14px}
+.tag{color:var(--teal);font-weight:650;letter-spacing:.07em;text-transform:uppercase;font-size:12px}
+h1,h2,article{font-family:Georgia,"Times New Roman",serif}
+h1{font-size:clamp(32px,4.1vw,47px);letter-spacing:-.028em;line-height:1.12;text-wrap:balance;margin:11px 0 20px}
+h2{font-size:29px;letter-spacing:-.012em;margin:0 0 12px;line-height:1.2}
+h3{font-size:16px;margin:0 0 9px}
+.by{margin:0 0 29px;color:var(--muted);font-size:15px}
+.by strong{color:var(--ink)}
+.body{border-top:1px solid var(--hair);padding:28px 0 8px;display:grid;grid-template-columns:minmax(0,2.4fr) minmax(200px,1fr);gap:6%}
+article{font-size:19px;line-height:1.56;color:#172f42}
+p{margin:0 0 15px}
+aside{padding-top:5px}
+aside h3{font-size:15px;margin-bottom:18px}
+dl{margin:0 0 21px}
+dl div{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:9px 0;border-top:1px solid var(--hair)}
+dd{margin:0;font-size:23px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;font-weight:600}
+dt,aside p,aside a{font-size:14px}
+dt,aside p,figcaption,.citation{color:var(--muted)}
+aside a{font-weight:600}
+figure{margin:9px 0 28px}
+table{border-collapse:collapse;width:100%;text-align:right;line-height:1.35;font-size:15px;font-variant-numeric:tabular-nums}
+th,td{padding:12px 10px;border-bottom:1px solid var(--hair)}
+th:first-child{text-align:left;padding-left:0}
+thead{font-size:13px;color:var(--muted);vertical-align:bottom}
+thead tr{border-bottom:1.5px solid #6f879d}
+tbody th{font-weight:500;white-space:nowrap}
+.bar{color:var(--teal);display:inline-block;width:min(10vw,96px);height:7px;background:#e2edf0;margin-right:14px;vertical-align:middle}
+.bar b{display:block;background:currentColor;height:100%}
+.metric{display:inline-block;width:1em}
+figcaption,.citation{margin:12px 0 0;font-size:14px;line-height:1.5}
+.citation{margin:0 0 26px}
+footer{border-top:1px solid var(--hair);padding:20px 0 32px;font-size:14px}
+@media(max-width:720px){
+ .brand{font-size:18px;gap:5px}.brand img{width:33px;height:30px}
+ nav div{gap:8px;min-height:52px}nav a{font-size:13px}
+ .tools{margin-top:23px;gap:7px}.tag{font-size:11px}
+ h1{font-size:30px;text-wrap:pretty}.by{font-size:14px;margin-bottom:18px}
+ .body{display:block;padding-top:20px}article{font-size:18px}aside{padding:13px 0 20px}
+ .bar{display:none}table,tbody,thead,tr,th,td{display:block}
+ thead{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}
+ tbody th,td{border:0;padding:4px 0}
+ td{display:flex;justify-content:space-between;gap:10px}
+ td::before{content:attr(data-label);color:var(--muted);text-align:left}
+ tbody tr{border-top:1px solid var(--hair);padding:8px 0}
+ tbody th{font-weight:600;font-size:16px}
+}
+@page{size:A4;margin:17mm 18mm}
+@media print{
+ body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ main{width:100%}nav,.tools a,aside,footer{display:none}
+ .tools{margin:0 0 4pt}.tag{font-size:9pt}
+ h1{font-size:21pt;line-height:1.09;margin:8pt 0 9pt}
+ .by{font-size:10pt;margin:0 0 12pt}
+ h2{font-size:15pt;margin:0 0 6pt}
+ .body{display:block;padding:12pt 0 0}
+ article{font:12pt/1.35 "Times New Roman",serif}p{margin:0 0 7pt}
+ figure{margin:14pt 0}h3{font-size:11pt}
+ table{display:table;font-size:10pt}thead{display:table-header-group;position:static;clip-path:none;overflow:visible;width:auto;height:auto;font-size:9pt}
+ tbody{display:table-row-group}tr{display:table-row}th,td,tbody th{display:table-cell;font-size:9pt;border-bottom:1px solid var(--hair);padding:6pt 4pt}td::before{display:none}
+ .bar{display:inline-block;width:46pt}
+ figcaption,.citation{font-size:9pt;line-height:1.35}a{text-decoration:none}
+ .citation:after{display:block;content:"DesulfoBase   ·   jagadrupa.github.io/DesulfoBase/";margin-top:9pt;font-weight:bold;color:var(--ink)}
+}
+</style>
+</head>
+<body>
+<nav aria-label="DesulfoBase"><div><a class="brand" href="./"><img alt="" src="./desulfobase.png">DesulfoBase</a><a href="./#list">Browse species →</a></div></nav>
+<main>
+<header>
+<div class="tools"><span class="tag">Manuscript in preparation</span><a href="./DesulfoBase-Abstract.pdf" download>Download PDF</a></div>
+<h1>Host-specific divergence in motility and sulfur metabolism across 2,000 <i>Desulfovibrio</i> genomes</h1>
+<p class="by"><strong>Jagadrupa Sahoo</strong> · First author · Technical University of Munich</p>
+</header>
+<div class="body">
+<article>
+<h2>Abstract</h2>
+<p>Members of the genus <i>Desulfovibrio</i> inhabit both animal intestines and environmental habitats. We asked how the genetic capacity for motility and sulfur metabolism varies among species recovered from different hosts.</p>
+<p>We combined the collection published by Zheng and colleagues with additional genomes from the Genome Taxonomy Database (GTDB R226). Of the 2,864 genomes analysed, 2,023 remained after quality filtering and clustering at 99.9% average nucleotide identity. We compared flagellin gene counts and the completeness of predicted sulfur pathways across the 78 species represented.</p>
+<p>Human samples accounted for 1,841 genomes but represented only 33 of 78 species. In the predominantly human-associated <i>D. piger</i>, the median flagellin gene count was zero. Two species recovered exclusively from mice in this collection, <i>D.</i>&nbsp;sp009773975 and <i>D.</i>&nbsp;sp910575755, had medians of nine and three genes per genome, respectively. We found a complete predicted sulfate uptake pathway in 155 of 157 <i>D. piger</i> genomes and seven of eight <i>D.</i>&nbsp;sp910575755 genomes, but in none of the 34 <i>D.</i>&nbsp;sp009773975 genomes.</p>
+<p>The two mouse-associated species differed in both traits. Host origin alone therefore provides an incomplete picture of the genetic capacity for motility and sulfur metabolism in <i>Desulfovibrio</i>.</p>
+</article>
+<aside aria-label="Collection summary">
+<h3>DesulfoBase collection</h3>
+<dl>
+<div><dt>Input genomes</dt><dd>2,864</dd></div>
+<div><dt>Representatives</dt><dd>2,023</dd></div>
+<div><dt>Species</dt><dd>78</dd></div>
+</dl>
+<p>The reference set includes 1,969 genomes assembled from metagenomes and 54 isolate genomes.</p>
+<p><a href="./#tree">Explore the phylogeny →</a></p>
+<p><a href="./#methods">Methods and data sources →</a></p>
+</aside>
+</div>
+<figure>
+<h3>Flagellin genes and sulfate uptake in three representative species</h3>
+<table>
+<thead><tr><th scope="col">Species</th><th scope="col">Most frequent host</th><th scope="col">Genomes</th><th scope="col">Median flagellin genes<br>per genome</th><th scope="col">Complete sulfate<br>uptake pathway</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="./#species/sp009773975/functions"><i>D.</i>&nbsp;sp009773975</a></th><td data-label="Most frequent host">Mouse</td><td data-label="Genomes">34</td><td data-label="Median flagellin genes per genome"><span class="bar" aria-hidden="true"><b style="width:100%"></b></span><span class="metric">9</span></td><td data-label="Complete sulfate uptake pathway">0 / 34</td></tr>
+<tr><th scope="row"><a href="./#species/sp910575755/functions"><i>D.</i>&nbsp;sp910575755</a></th><td data-label="Most frequent host">Mouse</td><td data-label="Genomes">8</td><td data-label="Median flagellin genes per genome"><span class="bar" aria-hidden="true"><b style="width:33.333%"></b></span><span class="metric">3</span></td><td data-label="Complete sulfate uptake pathway">7 / 8</td></tr>
+<tr><th scope="row"><a href="./#species/piger/functions"><i>D. piger</i></a></th><td data-label="Most frequent host">Human</td><td data-label="Genomes">157</td><td data-label="Median flagellin genes per genome"><span class="bar" aria-hidden="true"><b style="width:0"></b></span><span class="metric">0</span></td><td data-label="Complete sulfate uptake pathway">155 / 157</td></tr>
+</tbody>
+</table>
+<figcaption>Counts describe annotated genes in the curated genomes. Incomplete assemblies can obscure genes. Motility and sulfate uptake were inferred from sequence data and were not measured experimentally.</figcaption>
+</figure>
+<p class="citation"><strong>Reference collection</strong> · Zheng, T. et al. <a href="https://www.nature.com/articles/s41467-026-78314-1">Nature Communications 17, 10655 (2026)</a> · <a href="https://doi.org/10.5281/zenodo.17927643">Zenodo data record</a> · <a href="https://gtdb.ecogenomic.org/">GTDB R226</a></p>
+<footer><a href="./">Explore DesulfoBase</a><a href="https://jagadrupa.github.io/research.html#tum">Research at TUM</a></footer>
+</main>
+</body>
+</html>
