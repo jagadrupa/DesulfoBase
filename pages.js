@@ -43,7 +43,7 @@ function hostBars(group){
 }
 function home(){
  const mags=records.filter(g=>g.genome_type==='MAG').length
- return grid(card('Genome sources',hostBars(all)+`<p>${fmt(mags)} metagenome-assembled genomes (MAGs) and ${fmt(records.length-mags)} isolate genomes.</p><div class="links"><a href="#genomes">Browse genomes →</a><a href="#list">Compare species →</a></div>`),
+ return grid(card('Genome sources',hostBars(all)+`<p>${fmt(mags)} metagenome-assembled genomes (MAGs) and ${fmt(records.length-mags)} isolate genomes.</p><div class="links"><a href="#genomes">Browse genomes →</a><a href="#list">Compare species →</a><a href="./abstract.html#compare">Compare a FASTA →</a></div>`),
  card('About this collection','<p>This collection combines genomes from Zheng et al. with additional genomes from GTDB R226. Compare species across hosts, inspect assembly quality and trace each record to its source.</p><div class="links"><a href="./abstract.html">Read abstract →</a><a href="#methods">Methods and citations →</a><a href="#downloads">Download data →</a><a href="/v1">Data index ↓</a></div>'))
 }
 function norm(value){
@@ -229,7 +229,7 @@ function navigate(){
   content=speciesPage(species,group)
  }else if(route==='compare'){
   title='Genome and strain comparison';intro='Compare assembly quality, cluster membership and classification.'
-  content=comparePage(id)
+  content='<p class="links"><a href="./abstract.html#compare">Compare your genome against all 2,023 references →</a><a href="./abstract.html#api">Browser API →</a></p>'+comparePage(id)
  }else if(route==='history'){
   title='History';intro='Taxonomy changes and the current DesulfoBase release.'
   content=card('Reference history','Loading records…')
