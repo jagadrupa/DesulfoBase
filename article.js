@@ -4,18 +4,18 @@ const fmt=n=>n.toLocaleString('en-GB')
 const val=n=>n.toFixed(5)
 const elem=(tag,text)=>{const el=document.createElement(tag);el.textContent=text;return el}
 const link=(path,text)=>{const a=elem('a',text);a.href='./#'+path;return a}
-const fig=document.querySelector('figure')
-$('zoom').onclick=()=>{
-  const v=fig.classList.toggle('zoom')
-  $('zoom').setAttribute('aria-expanded',String(v))
-  $('zoom').textContent=v?'Fit to page':'Enlarge figure'
-  $('canvas').scrollLeft=0
+const doc=document
+doc.documentElement.classList.add('js')
+const fig=doc.querySelector('figure'),zoom=doc.getElementById('zoom'),menu=doc.querySelector('.toc')
+zoom.onclick=()=>{
+ const expanded=fig.classList.toggle('zoom')
+ zoom.setAttribute('aria-expanded',String(expanded))
+ zoom.querySelector('span').textContent=expanded?'Fit to page':'Enlarge'
+ const viewport=doc.getElementById('canvas')
+ viewport.scrollLeft=expanded?(viewport.scrollWidth-viewport.clientWidth)/2:0
 }
-const original=$('readout').cloneNode(true)
-for(const tip of document.querySelectorAll('#phylo a')){
-  tip.onmouseenter=tip.onfocus=()=>{$('readout').textContent=tip.getAttribute('aria-label')}
-  tip.onmouseleave=tip.onblur=()=>{$('readout').replaceChildren(...original.cloneNode(true).childNodes)}
-}
+doc.addEventListener('click',e=>{if(!menu.contains(e.target)||e.target.closest('nav a'))menu.open=false})
+doc.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.open){menu.open=false;menu.querySelector('summary').focus()}})
 function onHash(){
   if(location.hash==='#api'){$('api').open=true;$('api').scrollIntoView()}
 }

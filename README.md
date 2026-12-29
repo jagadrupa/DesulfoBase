@@ -1,18 +1,40 @@
-# DesulfoBase
+# DesulfoBase: genomic diversity and functional specialisation of *Desulfovibrio* across diverse ecological niches
 
-[Open the interactive website](https://jagadrupa.github.io/DesulfoBase/) · [Read the research abstract](https://jagadrupa.github.io/DesulfoBase/abstract.html) · [Download the one-page PDF](https://jagadrupa.github.io/DesulfoBase/DesulfoBase-Abstract.pdf)
+**Jagadrupa Sahoo** · First author · Manuscript in preparation
 
-DesulfoBase brings together 2,023 strain representatives from 78 *Desulfovibrio* species. Explore the phylogeny, search by species or accession, compare genome annotations and download summary tables.
+[Open DesulfoBase](https://jagadrupa.github.io/DesulfoBase/) · [Compare a genome](https://jagadrupa.github.io/DesulfoBase/abstract.html#compare) · [Interactive abstract](https://jagadrupa.github.io/DesulfoBase/abstract.html) · [One-page PDF](./DesulfoBase-Abstract.pdf)
 
-## Research
+## Species phylogeny
 
-**DesulfoBase: genomic diversity and functional specialisation of *Desulfovibrio* across diverse ecological niches**
+[![Species phylogeny](./figures/GTDB-R226.svg)](https://jagadrupa.github.io/DesulfoBase/#tree)
 
-Manuscript in preparation. Jagadrupa Sahoo is first author. The analysis compared 2,864 input genomes and retained one high-quality representative per qualifying strain cluster. Species profiles report genomic predictions. The distribution of hosts reflects the studies in the collection.
+[Explore the tree](https://jagadrupa.github.io/DesulfoBase/#tree) · [Full-size tree](./figures/GTDB-R226.svg) · [Graphical abstract](./DesulfoBase-graphical-abstract.svg)
 
-[![Phylogeny, source distributions, gene profiles and genome comparison](./DesulfoBase-graphical-abstract.svg)](https://jagadrupa.github.io/DesulfoBase/abstract.html)
+## Abstract
 
-## Compare a genome
+Members of the genus *Desulfovibrio* inhabit animal intestines and a range of environmental niches. To examine how their genetic capacity for motility and sulfur metabolism varies across hosts, we compiled 2,864 genomes from the collection of Zheng and colleagues and the Genome Taxonomy Database (GTDB R226). Quality filtering and clustering at 99.9% average nucleotide identity yielded 2,023 strain representatives spanning 78 species.
+
+Human samples contributed 1,841 genomes but accounted for only 33 species. Across the collection, 1,748 genomes carried a complete predicted sulfate uptake pathway. Two species recovered exclusively from mice showed contrasting profiles. *D.* sp009773975 carried a median of nine flagellin genes per genome and lacked a complete sulfate uptake pathway in all 34 genomes. *D.* sp910575755 carried a median of three flagellin genes, and seven of eight genomes had a complete pathway. In the predominantly human-associated *D. piger*, we detected no flagellin genes, yet 155 of 157 genomes carried the complete pathway.
+
+These differences between two mouse-associated species show that host origin alone cannot explain the distribution of these traits. DesulfoBase places these gene profiles on a species tree and lets users compare the sequence composition of a new genome with the full collection.
+
+## Using a FASTA file
+
+### 1. Choose an assembly
+
+Open [Compare a genome](https://jagadrupa.github.io/DesulfoBase/abstract.html#compare) and select **FASTA file**. Choose one `.fa`, `.fna` or `.fasta` file, optionally compressed with gzip. Select **Compare genome** to run the comparison in your browser.
+
+![FASTA file selected with the Compare genome button below it](./figures/choose-fasta.png)
+
+### 2. Read the ranking
+
+The closest composition matches appear first. Here the example assembly `GCF_948604435.1` already belongs to the collection, so its own profile ranks first with zero distance. Use **Show** to keep one match per species, or download the ranking as **CSV** or **JSON**.
+
+![Ranked references for the example assembly, with a zero distance for the first match](./figures/ranked-references.png)
+
+To try the tool without a file, select **Try a mouse genome**. This example excludes the selected reference itself.
+
+## Browser API and interpretation
 
 [Try a FASTA or catalogue ID](https://jagadrupa.github.io/DesulfoBase/abstract.html#compare) · [Browser API](https://jagadrupa.github.io/DesulfoBase/abstract.html#api)
 
