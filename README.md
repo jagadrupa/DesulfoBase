@@ -6,7 +6,9 @@ DesulfoBase brings together 2,023 strain representatives from 78 *Desulfovibrio*
 
 ## Research
 
-*Host-specific divergence in motility and sulfur metabolism across 2,000 Desulfovibrio genomes* is a manuscript in preparation. Jagadrupa Sahoo is first author. The analysis compared 2,864 input genomes and retained one high-quality representative per qualifying strain cluster. Species profiles report genomic predictions. The distribution of hosts reflects the studies in the collection.
+**DesulfoBase: genomic diversity and functional specialisation of *Desulfovibrio* across diverse ecological niches**
+
+Manuscript in preparation. Jagadrupa Sahoo is first author. The analysis compared 2,864 input genomes and retained one high-quality representative per qualifying strain cluster. Species profiles report genomic predictions. The distribution of hosts reflects the studies in the collection.
 
 ## Sources
 
