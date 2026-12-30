@@ -11,9 +11,9 @@
 </head>
 <body class="db">
 <div class="shell">
-<nav class="repo" aria-label="GitHub project"><svg width="16" height="16" class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2h12v16H5a2.5 2.5 0 0 1-2.5-2.5v-11A2.5 2.5 0 0 1 5 2ZM3 14h14M7 5h6"/></svg><a href="https://github.com/jagadrupa">jagadrupa</a><span>/</span><a href="https://github.com/jagadrupa/DesulfoBase">DesulfoBase</a><span>Public</span></nav>
+<nav class="repo" aria-label="GitHub project"><svg width="16" height="16" class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2h12v16H5a2.5 2.5 0 0 1-2.5-2.5v-11A2.5 2.5 0 0 1 5 2ZM3 14h14M7 5h6"/></svg><a href="https://github.com/jasa2764">jasa2764</a><span>/</span><a href="https://github.com/jasa2764/DesulfoBase">DesulfoBase</a><span>Public</span></nav>
 <div class="document">
-<header class="filehead"><a href="https://github.com/jagadrupa/DesulfoBase#readme" class="filename" title="Read on GitHub"><svg width="16" height="16" class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 5Q6 2 1.7 4v12Q6 14 10 17Q14 14 18.3 16V4Q14 2 10 5v12"/></svg>README.md</a>
+<header class="filehead"><a href="https://github.com/jasa2764/DesulfoBase#readme" class="filename" title="Read on GitHub"><svg width="16" height="16" class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 5Q6 2 1.7 4v12Q6 14 10 17Q14 14 18.3 16V4Q14 2 10 5v12"/></svg>README.md</a>
 <div class="docnav"><a href="./DesulfoBase-Abstract.pdf" aria-label="Open one-page PDF" title="Open one-page PDF"><svg width="16" height="16" class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11M5 8l5 5 5-5M3 14v3h14v-3"/></svg> PDF</a>
 <details class="toc"><summary aria-label="Contents"><svg width="16" height="16" class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4h11M7 10h11M7 16h11M2 4h.8M2 10h.8M2 16h.8"/></svg><span class="label">Contents</span></summary><nav><a href="#phylogeny">Species phylogeny</a><a href="#abstract">Abstract</a><a href="#compare">Compare a genome</a><a href="#walkthrough">Using a FASTA file</a><a href="#api">Browser API</a><a href="#sources">Sources</a></nav></details></div></header>
 <main>
@@ -49,7 +49,7 @@
 <details id="api"><summary>Browser API and comparison method</summary>
 <p>The JavaScript module runs locally in a modern browser. It downloads fixed reference profiles from this site. No API key, server upload or account is required.</p>
 <pre><code>import { compareGenome, compareReference, referenceGenomes }
-  from 'https://jagadrupa.github.io/DesulfoBase/compare-genome.js'
+  from 'https://jasa2764.github.io/DesulfoBase/compare-genome.js'
 
 const file = document.querySelector('input[type=file]').files[0]
 const { query, matches } = await compareGenome(file)
@@ -61,9 +61,9 @@ const catalogue = await referenceGenomes()</code></pre>
 <p>Use one assembled genome. Inputs with fewer than 10,000 unambiguous windows or 100 occupied bins are excluded. Fragmented or incomplete assemblies, GC content and contamination can affect rankings. For the precomputed GTDB tree, select a reference species in the figure.</p>
 </details></section>
 <section id="walkthrough"><h2>Using a FASTA file</h2>
-<h3>1. Choose an assembly</h3><p>Open <a href="https://jagadrupa.github.io/DesulfoBase/abstract.html#compare">Compare a genome</a> and select <b>FASTA file</b>. Choose one <code>.fa</code>, <code>.fna</code> or <code>.fasta</code> file, optionally compressed with gzip. Select <b>Compare genome</b> to run the comparison in your browser.</p><a class="shot" href="./figures/choose-fasta.png"><img width="1860" height="476" src="./figures/choose-fasta.png" alt="FASTA file selected with the Compare genome button below it"></a>
+<h3>1. Choose an assembly</h3><p>Open <a href="https://jasa2764.github.io/DesulfoBase/abstract.html#compare">Compare a genome</a> and select <b>FASTA file</b>. Choose one <code>.fa</code>, <code>.fna</code> or <code>.fasta</code> file, optionally compressed with gzip. Select <b>Compare genome</b> to run the comparison in your browser.</p><a class="shot" href="./figures/choose-fasta.png"><img width="1860" height="476" src="./figures/choose-fasta.png" alt="FASTA file selected with the Compare genome button below it"></a>
 <h3>2. Read the ranking</h3><p>The closest composition matches appear first. Here the example assembly <code>GCF_948604435.1</code> already belongs to the collection, so its own profile ranks first with zero distance. Use <b>Show</b> to keep one match per species, or download the ranking as <b>CSV</b> or <b>JSON</b>.</p><a class="shot" href="./figures/ranked-references.png"><img width="1860" height="1186" src="./figures/ranked-references.png" alt="Ranked references for the example assembly, with a zero distance for the first match"></a>
-</section><p class="online">To try the tool without a file, select <b>Try a mouse genome</b>. This example excludes the selected reference itself.</p><p id="sources" class="sources"><strong>Reference collection</strong> · Zheng, T. et al. <a href="https://www.nature.com/articles/s41467-026-78314-1">Nature Communications 17, 10655 (2026)</a> · <a href="https://doi.org/10.5281/zenodo.17927643">Zenodo data record</a> · <a href="https://gtdb.ecogenomic.org/">GTDB R226</a><br><a href="https://jagadrupa.github.io/DesulfoBase/abstract.html#compare">Compare a genome on DesulfoBase</a></p>
+</section><p class="online">To try the tool without a file, select <b>Try a mouse genome</b>. This example excludes the selected reference itself.</p><p id="sources" class="sources"><strong>Reference collection</strong> · Zheng, T. et al. <a href="https://www.nature.com/articles/s41467-026-78314-1">Nature Communications 17, 10655 (2026)</a> · <a href="https://doi.org/10.5281/zenodo.17927643">Zenodo data record</a> · <a href="https://gtdb.ecogenomic.org/">GTDB R226</a><br><a href="https://jasa2764.github.io/DesulfoBase/abstract.html#compare">Compare a genome on DesulfoBase</a></p>
 </main></div>
-<footer><a href="https://github.com/jagadrupa/DesulfoBase#readme">View README on GitHub</a><a href="https://jagadrupa.github.io/research.html#tum">Research at TUM</a></footer>
+<footer><a href="https://github.com/jasa2764/DesulfoBase#readme">View README on GitHub</a><a href="https://jasa2764.github.io/research.html#tum">Research at TUM</a></footer>
 </div></body></html>

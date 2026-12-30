@@ -2,13 +2,13 @@
 
 **Jagadrupa Sahoo** · First author · Manuscript in preparation
 
-[Open DesulfoBase](https://jagadrupa.github.io/DesulfoBase/) · [Compare a genome](https://jagadrupa.github.io/DesulfoBase/abstract.html#compare) · [Interactive abstract](https://jagadrupa.github.io/DesulfoBase/abstract.html) · [One-page PDF](./DesulfoBase-Abstract.pdf)
+[Open DesulfoBase](https://jasa2764.github.io/DesulfoBase/) · [Compare a genome](https://jasa2764.github.io/DesulfoBase/abstract.html#compare) · [Interactive abstract](https://jasa2764.github.io/DesulfoBase/abstract.html) · [One-page PDF](./DesulfoBase-Abstract.pdf)
 
 ## Species phylogeny
 
-[![Species phylogeny](./figures/GTDB-R226.svg)](https://jagadrupa.github.io/DesulfoBase/#tree)
+[![Species phylogeny](./figures/GTDB-R226.svg)](https://jasa2764.github.io/DesulfoBase/#tree)
 
-[Explore the tree](https://jagadrupa.github.io/DesulfoBase/#tree) · [Full-size tree](./figures/GTDB-R226.svg) · [Graphical abstract](./DesulfoBase-graphical-abstract.svg)
+[Explore the tree](https://jasa2764.github.io/DesulfoBase/#tree) · [Full-size tree](./figures/GTDB-R226.svg) · [Graphical abstract](./DesulfoBase-graphical-abstract.svg)
 
 ## Abstract
 
@@ -22,7 +22,7 @@ These differences between two mouse-associated species show that host origin alo
 
 ### 1. Choose an assembly
 
-Open [Compare a genome](https://jagadrupa.github.io/DesulfoBase/abstract.html#compare) and select **FASTA file**. Choose one `.fa`, `.fna` or `.fasta` file, optionally compressed with gzip. Select **Compare genome** to run the comparison in your browser.
+Open [Compare a genome](https://jasa2764.github.io/DesulfoBase/abstract.html#compare) and select **FASTA file**. Choose one `.fa`, `.fna` or `.fasta` file, optionally compressed with gzip. Select **Compare genome** to run the comparison in your browser.
 
 ![FASTA file selected with the Compare genome button below it](./figures/choose-fasta.png)
 
@@ -36,7 +36,7 @@ To try the tool without a file, select **Try a mouse genome**. This example excl
 
 ## Browser API and interpretation
 
-[Try a FASTA or catalogue ID](https://jagadrupa.github.io/DesulfoBase/abstract.html#compare) · [Browser API](https://jagadrupa.github.io/DesulfoBase/abstract.html#api)
+[Try a FASTA or catalogue ID](https://jasa2764.github.io/DesulfoBase/abstract.html#compare) · [Browser API](https://jasa2764.github.io/DesulfoBase/abstract.html#api)
 
 Choose one assembled DNA genome as a local FASTA file, a gzipped FASTA or pasted FASTA text. The browser downloads the same reference summaries for every query. Neither the query nor its filename leaves the browser. The results table can show all matches or the closest representative per species. Export the selected ranking as CSV or JSON.
 
@@ -44,7 +44,7 @@ The JavaScript module works in a browser with native gzip decompression. A catal
 
 ```js
 import { compareGenome, compareReference, referenceGenomes }
-  from 'https://jagadrupa.github.io/DesulfoBase/compare-genome.js'
+  from 'https://jasa2764.github.io/DesulfoBase/compare-genome.js'
 
 const demo = await compareReference('GCF_948604435.1')
 console.table(demo.matches.slice(0, 5))
@@ -58,7 +58,7 @@ console.table(demo.matches.slice(0, 5))
 
 ## Sources
 
-The reference set combines the [collection described by Zheng et al.](https://www.nature.com/articles/s41467-026-78314-1) and [associated data record](https://doi.org/10.5281/zenodo.17927643) with additional genomes from the [Genome Taxonomy Database](https://gtdb.ecogenomic.org/), release 226. See [Methods and citations](https://jagadrupa.github.io/DesulfoBase/#methods) for curation details. The browser distributes derived annotations, public accession metadata and aggregate summaries. Sequence data remain with their source archives. Source terms apply.
+The reference set combines the [collection described by Zheng et al.](https://www.nature.com/articles/s41467-026-78314-1) and [associated data record](https://doi.org/10.5281/zenodo.17927643) with additional genomes from the [Genome Taxonomy Database](https://gtdb.ecogenomic.org/), release 226. See [Methods and citations](https://jasa2764.github.io/DesulfoBase/#methods) for curation details. The browser distributes derived annotations, public accession metadata and aggregate summaries. Sequence data remain with their source archives. Source terms apply.
 
 ## Local use
 
